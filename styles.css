@@ -1,0 +1,59 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 19px;
+  background-color: maroon;
+  font-size: large;
+}
+
+.logoimg {
+  width: 50px;
+  border-radius: 50%;
+  align-items: start;
+}
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 0px;
+  margin: 0;
+  padding: 0;
+}
+.menu-li {
+  margin-left: 5%;
+}
+.menu-li a {
+  color: darkgray;
+  text-decoration: none;
+  text-align: center;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: darkgray;
+  display: flex;
+  flex-direction: column;
+  background-color: darkred;
+}
+
+.info-box {
+  width: 450px;
+  margin: 50px auto;
+  border: 2px solid black;
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  color: darkgray;
+  background-color: maroon;
+}
+.box-logo {
+  width: 50px;
+  height: auto;
+  display: block;
+  margin: 10px auto;
+  border-radius: 50%;
+}
